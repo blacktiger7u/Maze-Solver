@@ -71,15 +71,8 @@ until it finds the correct path(end).
 | `12_solved`       | ![img_14.png](img/img_14.png) | forbidden signs at the loaded maze      |
 | `13_empty`        | ![img_15.png](img/img_15.png) | maze is empty                           |
 
-## known limitations, and consulted sources
+## known limitations,
 
 ### known limitations
 Algorithm used does NOT always provide the shortest route.
 gui doesnt work onclick - you only can use the keyboard
-
-### consulted sources
-Matura informatyka 2026 maj (poziom rozszerzony) task 4 - corporation
-https://www.pygame.org/docs/
-https://www.youtube.com/watch?v=Urx87-NMm6c
-https://www.w3schools.com/python/python_try_except.asp
-https://www.geeksforgeeks.org/python/python-object/
